@@ -15,5 +15,5 @@ HTML
     <div class="container mt-4">
         <h1><?php echo "Github Action"; ?></h1>
     </div>
-<!-- </body>
-</html> -->
+</body>
+<!-- </html> -->
