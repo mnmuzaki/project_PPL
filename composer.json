@@ -1,5 +1,19 @@
 {
-    "require-dev": {
-        "phpunit/phpunit": "^11.5"
-    }
+    "name": "phpunit/phpunit",
+    "description": "testing phpunit",
+    "require": {
+        "phpunit/php-token-stream": "^4.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Phpunit\\Phpunit\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "zax",
+            "email": "m.n.muzaki@gmail.com"
+        }
+    ]
 }
